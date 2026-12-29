@@ -93,4 +93,5 @@ For production, use managed PostgreSQL and Redis, object storage for images, str
 
 Run `npm run migrate` to add the customer and order lookup indexes before deploying this version. The current product and customer list endpoints still return complete lists, so paginate those endpoints and load-test the real database and deployment before claiming support for a million records or customers.
 #   k y r o t e c h r e t a i l  
+ #   k y r o t e c h r e t a i l  
  
